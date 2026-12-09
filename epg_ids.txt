@@ -3,10 +3,10 @@ Football.Dummy.us
 NFL.Dummy.us
 News.24.7.bud
 NFL.Replay.as
-Channel5.bud
-Channel6.bud
-Channel7.bud
-Channel8.bud
+NoInformation.as
+KeineInfo.as
+ReplayInfo.as
+SpectrumNews.as
 Channel9.bud
 Channel10.bud
 Channel11.bud
