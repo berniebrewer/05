@@ -9,9 +9,9 @@ def generate_multi_channel_epg():
     channels = [
         {"id": "INFO.bud", "name": "INFO CHANNEL", "logo": DEFAULT_LOGO},
         {"id": "Football.Dummy.us", "name": "Football", "logo": DEFAULT_LOGO},
-        {"id": "NFL.Dummy.us", "name": "NFL", "logo": DEFAULT_LOGO},
+        {"id": "NFL.Dummy.us", "name": "NFL Football", "logo": DEFAULT_LOGO},
         {"id": "News.24.7.bud", "name": "News 24/7", "logo": DEFAULT_LOGO},
-        {"id": "NFL.Replay.as", "name": "NFL Gameday Replay", "logo": DEFAULT_LOGO},
+        {"id": "NFL.Replay.as", "name": "NFL Game Re-Airs", "logo": DEFAULT_LOGO},
         {"id": "NoInformation.as", "name": "No Information available", "logo": DEFAULT_LOGO},
         {"id": "KeineInfo.as", "name": "keine Programminformation verfügbar", "logo": DEFAULT_LOGO},
         {"id": "ReplayInfo.as", "name": "Info Replay 01 - 14", "logo": DEFAULT_LOGO},
