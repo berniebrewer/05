@@ -9,7 +9,7 @@
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true"/>
   </channel>
   <channel id="NFL.Dummy.us">
-    <display-name>NFL Football</display-name>
+    <display-name>NFL</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true"/>
   </channel>
   <channel id="News.24.7.bud">
@@ -17,7 +17,7 @@
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true"/>
   </channel>
   <channel id="NFL.Replay.as">
-    <display-name>NFL Game Re-Airs</display-name>
+    <display-name>NFL Gameday Replay</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true"/>
   </channel>
   <channel id="NoInformation.as">
@@ -48,51 +48,11 @@
     <display-name>Channel Name 11</display-name>
     <icon src="https://github.com/BuddyChewChew/dummy-epg-project/blob/main/logos/default.png?raw=true"/>
   </channel>
-  <programme start="20261220190000 +0000" stop="20261221190000 +0000" channel="INFO.bud">
+  <programme start="20261221050000 +0000" stop="20261222050000 +0000" channel="INFO.bud">
     <title lang="en">Cleaning up playlists.</title>
     <desc lang="en">(CC)=CORDCUTTER ● (KSTV)=KSTV ● (PTV)=PEAKYTV
 Discord: https://discord.gg/fnsWGDy2mm
 </desc>
-  </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="Football.Dummy.us">
-    <title lang="en">Football</title>
-    <desc lang="en">Football</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="Football.Dummy.us">
     <title lang="en">Football</title>
@@ -150,141 +110,525 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">Football</title>
     <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Football.Dummy.us">
+    <title lang="en">Football</title>
+    <desc lang="en">Football</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="NFL.Dummy.us">
-    <title lang="en">NFL Football</title>
-    <desc lang="en">NFL Football</desc>
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="News.24.7.bud">
-    <title lang="en">News 24/7</title>
-    <desc lang="en">News 24/7</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="NFL.Dummy.us">
+    <title lang="en">NFL</title>
+    <desc lang="en">NFL</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="News.24.7.bud">
     <title lang="en">News 24/7</title>
@@ -342,141 +686,525 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">News 24/7</title>
     <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="News.24.7.bud">
+    <title lang="en">News 24/7</title>
+    <desc lang="en">News 24/7</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="NFL.Replay.as">
-    <title lang="en">NFL Game Re-Airs</title>
-    <desc lang="en">NFL Game Re-Airs</desc>
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="NoInformation.as">
-    <title lang="en">No Information available</title>
-    <desc lang="en">No Information available</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="NFL.Replay.as">
+    <title lang="en">NFL Gameday Replay</title>
+    <desc lang="en">NFL Gameday Replay</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="NoInformation.as">
     <title lang="en">No Information available</title>
@@ -534,45 +1262,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">No Information available</title>
     <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="KeineInfo.as">
-    <title lang="en">keine Programminformation verfügbar</title>
-    <desc lang="en">keine Programminformation verfügbar</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="NoInformation.as">
+    <title lang="en">No Information available</title>
+    <desc lang="en">No Information available</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="KeineInfo.as">
     <title lang="en">keine Programminformation verfügbar</title>
@@ -630,45 +1550,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">keine Programminformation verfügbar</title>
     <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="ReplayInfo.as">
-    <title lang="en">Info Replay 01 - 14</title>
-    <desc lang="en">Info Replay 01 - 14</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="KeineInfo.as">
+    <title lang="en">keine Programminformation verfügbar</title>
+    <desc lang="en">keine Programminformation verfügbar</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="ReplayInfo.as">
     <title lang="en">Info Replay 01 - 14</title>
@@ -726,45 +1838,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">Info Replay 01 - 14</title>
     <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="SpectrumNews.as">
-    <title lang="en">Spectrum News Wisconsin</title>
-    <desc lang="en">Spectrum News Wisconsin</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="ReplayInfo.as">
+    <title lang="en">Info Replay 01 - 14</title>
+    <desc lang="en">Info Replay 01 - 14</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="SpectrumNews.as">
     <title lang="en">Spectrum News Wisconsin</title>
@@ -822,45 +2126,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">Spectrum News Wisconsin</title>
     <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="Channel9.bud">
-    <title lang="en">Channel Name 9</title>
-    <desc lang="en">Channel Name 9</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="SpectrumNews.as">
+    <title lang="en">Spectrum News Wisconsin</title>
+    <desc lang="en">Spectrum News Wisconsin</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="Channel9.bud">
     <title lang="en">Channel Name 9</title>
@@ -918,45 +2414,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">Channel Name 9</title>
     <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="Channel10.bud">
-    <title lang="en">Channel Name 10</title>
-    <desc lang="en">Channel Name 10</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Channel9.bud">
+    <title lang="en">Channel Name 9</title>
+    <desc lang="en">Channel Name 9</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="Channel10.bud">
     <title lang="en">Channel Name 10</title>
@@ -1014,45 +2702,237 @@ Discord: https://discord.gg/fnsWGDy2mm
     <title lang="en">Channel Name 10</title>
     <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="Channel11.bud">
-    <title lang="en">Channel Name 11</title>
-    <desc lang="en">Channel Name 11</desc>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Channel10.bud">
+    <title lang="en">Channel Name 10</title>
+    <desc lang="en">Channel Name 10</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="Channel11.bud">
     <title lang="en">Channel Name 11</title>
@@ -1107,6 +2987,238 @@ Discord: https://discord.gg/fnsWGDy2mm
     <desc lang="en">Channel Name 11</desc>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261221230000 +0000" stop="20261222000000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222150000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222170000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222180000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223030000 +0000" stop="20261223040000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223090000 +0000" stop="20261223100000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223100000 +0000" stop="20261223110000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223130000 +0000" stop="20261223140000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261224010000 +0000" stop="20261224020000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="Channel11.bud">
+    <title lang="en">Channel Name 11</title>
+    <desc lang="en">Channel Name 11</desc>
+  </programme>
+  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="Channel11.bud">
     <title lang="en">Channel Name 11</title>
     <desc lang="en">Channel Name 11</desc>
   </programme>

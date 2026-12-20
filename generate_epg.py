@@ -9,9 +9,9 @@ def generate_multi_channel_epg():
     channels = [
         {"id": "INFO.bud", "name": "INFO CHANNEL", "logo": DEFAULT_LOGO},
         {"id": "Football.Dummy.us", "name": "Football", "logo": DEFAULT_LOGO},
-        {"id": "NFL.Dummy.us", "name": "NFL Football", "logo": DEFAULT_LOGO},
+        {"id": "NFL.Dummy.us", "name": "NFL", "logo": DEFAULT_LOGO},
         {"id": "News.24.7.bud", "name": "News 24/7", "logo": DEFAULT_LOGO},
-        {"id": "NFL.Replay.as", "name": "NFL Game Re-Airs", "logo": DEFAULT_LOGO},
+        {"id": "NFL.Replay.as", "name": "NFL Gameday Replay", "logo": DEFAULT_LOGO},
         {"id": "NoInformation.as", "name": "No Information available", "logo": DEFAULT_LOGO},
         {"id": "KeineInfo.as", "name": "keine Programminformation verfügbar", "logo": DEFAULT_LOGO},
         {"id": "ReplayInfo.as", "name": "Info Replay 01 - 14", "logo": DEFAULT_LOGO},
@@ -62,7 +62,7 @@ def generate_multi_channel_epg():
             
         else:
             # Generates 24 blocks of 1 hour each using the channel name
-            for i in range(24):
+            for i in range(72):
                 prog_start = base_start + datetime.timedelta(hours=i)
                 prog_stop = prog_start + datetime.timedelta(hours=1)
                 start_str = prog_start.strftime('%Y%m%d%H%M%S +0000')
