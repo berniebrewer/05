@@ -14,7 +14,7 @@ def generate_multi_channel_epg():
         {"id": "NFL.Replay.as", "name": "NFL Gameday - Full Unedited Broadcast", "logo": DEFAULT_LOGO},
         {"id": "NoInformation.as", "name": "No Information available", "logo": DEFAULT_LOGO},
         {"id": "KeineInfo.as", "name": "keine Programminformation verfügbar", "logo": DEFAULT_LOGO},
-        {"id": "ReplayInfo.as", "name": "Info Game Re-Airs 01 - 14", "logo": DEFAULT_LOGO},
+        {"id": "ReplayInfo.as", "name": "Info NFL Game Re-Airs 01 - 14", "logo": DEFAULT_LOGO},
         {"id": "SpectrumNews.as", "name": "Spectrum News Wisconsin", "logo": DEFAULT_LOGO},
         {"id": "Channel9.bud", "name": "Channel Name 9", "logo": DEFAULT_LOGO},
         {"id": "Channel10.bud", "name": "Channel Name 10", "logo": DEFAULT_LOGO},
